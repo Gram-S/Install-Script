@@ -8,9 +8,10 @@ sudo dnf install krita
 sudo dnf install keepassxc
 sudo dnf install godot
 sudo dnf install blender
+sudo dnf install obs # This is wrong probably?
 
 flatpak install flathub org.prismlauncher.PrismLauncher
-flatpak install flathub com.protonvpn.www
+flatpak install flathub com.protonvpn.www # Replace this with cli
 
 # Steam (needs RPM Fusion)
 sudo dnf install https://mirrors.rpmfusion.org/free/fedora/rpmfusion-free-release-$(rpm -E %fedora).noarch.rpm https://mirrors.rpmfusion.org/nonfree/fedora/rpmfusion-nonfree-release-$(rpm -E %fedora).noarch.rpm
