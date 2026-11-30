@@ -31,3 +31,4 @@ cargo install ghgrab
 sudo dnf install libxkbcommon-devel wayland-devel libX11-devel libXrandr-devel libXi-devel mesa-libGL-devel gtk3-devel
 git clone https://github.com/storytold/photocraft
 cd photocraft && cargo build --release -p photocraft
+# Add filmcraft
