@@ -4,7 +4,7 @@ rustup-init -y
 # make sure ~/.cargo/bin is on your PATH
 
 sudo dnf install neovim
-sudo dnf install krita
+sudo dnf install krita # Moko?
 sudo dnf install keepassxc
 sudo dnf install godot
 sudo dnf install blender
